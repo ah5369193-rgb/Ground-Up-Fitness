@@ -15,8 +15,8 @@ Ground Up Fitness is a static website for a fitness centre. It provides informat
 
 ## Group Members
 1. Abdul Hadi — Roll Number: [26F -3044]
-2. [ALI RAZA] — [26F -3042]
-3. [HAMZA JAMSHAD] — [26F -3038]
+2. ALI RAZA — [26F -3042]
+3. HAMZA JAMSHAD — [26F -3038]
 
 ## Project Purpose
 To develop a simple, user-friendly fitness centre website using HTML and CSS as part of our ICT project.
